@@ -1,0 +1,6 @@
+.root { border:1px solid #2c2f36; background:#1e2127; color:#e6e6e6; border-radius:.6rem; cursor:pointer; transition:filter .15s; }
+.root:hover { filter:brightness(1.1); }
+.sm { padding:.4rem .7rem; } .md { padding:.6rem .9rem; } .lg { padding:.8rem 1.1rem; }
+.full { width:100%; }
+.secondary { background:#0f172a; }
+.outline { background:transparent; border:3px solid currentColor; }
